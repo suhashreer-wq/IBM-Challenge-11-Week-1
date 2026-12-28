@@ -1,0 +1,7 @@
+name = "Student"
+age = 19
+course = "Biotechnology"
+
+print("Name:", name)
+print("Age:", age)
+print("Course:", course)
